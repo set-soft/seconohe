@@ -98,6 +98,12 @@ def register_nodes(
                 logger.warning(f"Duplicate UNIQUE_NAME '{unique_name}' detected! "
                                f"Class `{obj.__name__}` will overwrite the existing entry.")
 
+            # Use the docstring as description if none provided
+            if not hasattr(obj, 'DESCRIPTION'):
+                obj.DESCRIPTION = inspect.cleandoc(obj.__doc__ or "")
+                if not obj.DESCRIPTION:
+                    logger.warning(f"Class `{obj.__name__}` doesn't provide a DESCRIPTION")
+
             node_class_mappings[unique_name] = obj
             node_display_name_mappings[unique_name] = display_name + suffix
 

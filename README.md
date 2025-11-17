@@ -350,6 +350,9 @@ __all__ = ['NODE_CLASS_MAPPINGS', 'NODE_DISPLAY_NAME_MAPPINGS']
 
 This is all you need.
 
+> [!TIP]
+> You can just use the class docstring as `DESCRIPTION` for your node, just add it and don't declare the `DESCRIPTION`
+
 If you declare a variable named `SUFFIX` in your module all the display names for the nodes in the module will have " {SUFFIX}" added.
 
 #### ComfyUI API V3
