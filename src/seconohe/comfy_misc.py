@@ -42,9 +42,23 @@ except Exception:
         return None
 
 try:
-    from folder_paths import get_input_directory, get_output_directory
+    from folder_paths import get_input_directory, get_output_directory, get_annotated_filepath
 except ModuleNotFoundError:
     # No ComfyUI, this is a test environment
     def get_input_directory():
         return "./"
     get_output_directory = get_input_directory
+
+    def get_annotated_filepath(name):
+        return name
+
+
+try:
+    from comfy.utils import ProgressBar
+except Exception:
+    class ProgressBar():
+        def __init__(self, items):
+            pass
+
+        def update(self, inc):
+            pass
