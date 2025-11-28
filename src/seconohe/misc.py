@@ -9,7 +9,7 @@
 def format_bytes(num_bytes: int) -> str:
     """
     Converts a number of bytes into a human-readable string with appropriate units
-    (B, KB, MB, GB, TB).
+    (B, KiB, MiB, GiB, TiB).
 
     Args:
         num_bytes (int): The number of bytes to format.
@@ -22,7 +22,7 @@ def format_bytes(num_bytes: int) -> str:
     if num_bytes == 0:
         return "0 B"
 
-    power_labels = {0: 'B', 1: 'KB', 2: 'MB', 3: 'GB', 4: 'TB'}
+    power_labels = {0: 'B', 1: 'KiB', 2: 'MiB', 3: 'GiB', 4: 'TiB'}
 
     power = 0
     value = float(num_bytes)
