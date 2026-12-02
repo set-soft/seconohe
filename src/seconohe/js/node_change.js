@@ -6,7 +6,7 @@
 // This script adds an event named "set-audioseparation-node"
 // It can currently just modify a widget value for the current node
 
-import { app } from "/scripts/app.js";
+const { app } = window.comfyAPI.app;
 
 try {
     // Register a new extension

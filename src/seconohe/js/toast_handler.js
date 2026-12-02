@@ -6,7 +6,7 @@
 // This script adds an event named "set-audiobatch-toast"
 // Used to notify the user in the GUI using the Toast API
 
-import { app } from "/scripts/app.js";
+const { app } = window.comfyAPI.app;
 
 try {
     // Register a new extension
