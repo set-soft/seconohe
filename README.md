@@ -582,6 +582,19 @@ alpha channel.
    - Path registering mechanism
    - Fixed time measurement
    - Added abstraction for comfy.ops
+- 1.0.7 2025-12-02:
+   - Added helper for the SET_AudioDownload node (Batch Audio)
+   - Added support for ComfyUI not in the root of the web site
+   - Fixed prefixes in format_bytes
+   - Added Progress Bar and get_annotated_filepath
+   - Added Support for docstring as DESCRIPTION
+   - Added comfy_misc: Used to safely import ComfyUI functionality with fallbacks
+   - Added Status return for batched_min_max_norm
+   - Added in Tensor: Min/Max normalization for batches
+   - Added in Torch: get_default_comfy_device
+- 1.0.8 2025-12-03:
+   - Added Nodes 2.0 (Vue) support to the audio player helper
+
 
 ## &#x2696;&#xFE0F; License
 
